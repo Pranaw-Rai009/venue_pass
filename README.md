@@ -1,0 +1,1 @@
+Venue Pass : Seat Reservation System - We can select a hall and book it for event and allow users to book ticket for seats in the event.
